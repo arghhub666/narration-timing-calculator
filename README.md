@@ -1,5 +1,7 @@
 # Narration Timing Calculator
 
+[![CI](https://github.com/arghhub666/narration-timing-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/narration-timing-calculator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/narration-timing-calculator)
+
 A free AI-agent skill that times a narration script before you record
 it. It counts the words, applies a reading pace, adds pauses, and
 tells you how many words to cut or add to hit 15, 30, 40, or 60
@@ -27,3 +29,18 @@ seconds and fit.
 The result is an estimate based on the pace you pick. Real narrators
 speed up and slow down, so aim a second or two under your target.
 This times a script; it does not record or edit your video.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/timing.py`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/narration-timing-calculator
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
